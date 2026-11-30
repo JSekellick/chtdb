@@ -1,0 +1,14 @@
+; CHTDB: ; [ Kawloon's Gate (Japan) {SCPS-45014} ]
+
+[Infinite Money]
+Type = Gameshark
+Activation = EndFrame
+8007ED88 270F
+
+[Unlimited HP]
+Type = Gameshark
+Activation = EndFrame
+800A9ABC 03E8
+
+
+
